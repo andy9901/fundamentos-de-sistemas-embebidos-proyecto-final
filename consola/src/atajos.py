@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # atajos.py — Atajos globales del gamepad: salir del juego y apagar
-# Autor: Ariadna Sanchez Meza · Licencia: MIT
+# Autor: Ariadna Osiris Sanchez Meza · Licencia: MIT
 import os, select, signal, subprocess, sys, time
 from evdev import InputDevice, ecodes, list_devices
 
