@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # usb_roms.py — Importa ROMs nuevas (y sus fotos/videos si están en subcarpetas), guarda estado en Mednafen y notifica a main.py
+# Autor: Luis Zuñiga Salgado · Licencia: MIT
 import json
 import os
 import shutil
