@@ -63,13 +63,12 @@ el aviso. Puedes elegir «Continuar jugando» (se carga el estado guardado) o «
 
 ## Estructura
 ```
-README.md
+README.md contiene el enlace del video ilustrativo
 LICENSE
 src/      código del menú, atajos, kiosko e importación por USB
 bin/      script de arranque (arranque.sh)
 assets/   recursos y ROMS.md con los créditos y licencias de los juegos
 doc/      reporte
-vid/      enlace del video
 ```
 
 ## Autores
