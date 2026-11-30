@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # arranque.sh — Reproduce la intro y luego inicia el menú de la consola retro
-# Autor: Ariadna Osiris Sánchez Meza · Licencia: MIT
+# Autor: Ariadna Osiris Sánchez Meza & Luis Zuñiga Salgado · Licencia: MIT
 
 RAIZ=/opt/consola
 INTRO="$RAIZ/assets/intro.mp4"
