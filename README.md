@@ -84,8 +84,10 @@ doc/      reporte
 | Lan Master | NES | Shiru | Dominio público | https://shiru.untergrund.net/software.shtml |
 | Lawn Mower | NES | Shiru | Dominio público | https://shiru.untergrund.net/software.shtml |
 | Keep on Driving | SNES | torte00 | MIT (código) | https://torte00.itch.io/keep-on-driving |
+| Flowers | SNES | [Autor en itch.io / GitHub] | Homebrew gratuito (uso no comercial) | https://goldlocke.itch.io/dottie-flowers?download |
 | Solar Guard | GBA | Deft Spade | GPL v3 (el arte de terceros conserva su licencia) | https://github.com/Deft-Spade/Solar-Guard/releases/tag/GBA-JAM-2021 |
 | CASCADE7 | GBA | Mick Schroeder | MIT | https://cascade7.mickschroeder.com |
+| Skyland | GBA | Evan Bowman (música: Music2Hues) | MPL-2.0 (código; arte y música con derechos reservados) | https://github.com/evanbowman/skyland-gba |
 
 El detalle de cada juego (créditos de arte y música, evidencias) está en [assets/ROMS.md](assets/ROMS.md).
 
