@@ -83,8 +83,9 @@ doc/      reporte
 | Concentration Room | NES | Damian Yerrick | GPL v3 o posterior | https://pineight.com/nes/ |
 | Lan Master | NES | Shiru | Dominio público | https://shiru.untergrund.net/software.shtml |
 | Lawn Mower | NES | Shiru | Dominio público | https://shiru.untergrund.net/software.shtml |
+| Excitebike | NES | Nintendo (Shigeru Miyamoto, Akito Nakatsuka) | Copyright / Propiedad intelectual de Nintendo (solo demostración educativa, ROM no redistribuida) | https://www.retrogames.cz/play_055-NES.php |
 | Keep on Driving | SNES | torte00 | MIT (código) | https://torte00.itch.io/keep-on-driving |
-| Flowers | SNES | [Autor en itch.io / GitHub] | Homebrew gratuito (uso no comercial) | https://goldlocke.itch.io/dottie-flowers?download |
+| Flowers | SNES | [Autor en itch.io / GitHub] | Homebrew gratuito (uso no comercial) | [Enlace de descarga del ROM] |
 | Solar Guard | GBA | Deft Spade | GPL v3 (el arte de terceros conserva su licencia) | https://github.com/Deft-Spade/Solar-Guard/releases/tag/GBA-JAM-2021 |
 | CASCADE7 | GBA | Mick Schroeder | MIT | https://cascade7.mickschroeder.com |
 | Skyland | GBA | Evan Bowman (música: Music2Hues) | MPL-2.0 (código; arte y música con derechos reservados) | https://github.com/evanbowman/skyland-gba |
