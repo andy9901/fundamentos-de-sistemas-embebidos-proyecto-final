@@ -1,4 +1,4 @@
-# Inventario y Licencias de Juegos Homebrew
+# Inventario y Licencias de Juegos
 
 ## Resumen de Licencias
 
@@ -13,6 +13,7 @@
 | 7 | **CASCADE7** | GBA | Mick Schroeder | Licencia MIT | [GitHub](https://github.com) | 20/nov/2026 |
 | 8 | **Dottie Flowers** | SNES | Goldlocke | Freeware / No comercial (Sin código fuente) | [itch.io](https://itch.io) | 24/nov/2026 |
 | 9 | **Skyland** | GBA | evanbowman | MPL-2.0 (Código) / Propietaria (Arte) | [itch.io](https://itch.io) / [GitHub](https://github.com) | 24/nov/2026 |
+| 10 | **Excitebike** | NES | Nintendo (© 1984) | Propietaria / Copyright (Todos los derechos reservados) | [retrogames.cz](https://www.retrogames.cz/play_055-NES.php) | 29/nov/2026 |
 
 ---
 
@@ -82,3 +83,8 @@
   * *Programación y Engine:* Evan Bowman (C++ desde cero, con intérprete integrado *Skyland LISP* para niveles y mods).
   * *Música:* Tema del título (*"Shadows"*) compuesto y grabado por **Music2Hues** (con licencia adquirida por el autor para el juego).
 * **Notas:** La licencia **MPL-2.0** cubre el software y código fuente. El arte del juego tiene derechos reservados (no está bajo licencia libre y no se permite su reutilización sin permiso). La descarga de `Skyland.gba` es gratuita, pero su reventa física o digital está prohibida.
+
+### 10. Excitebike
+* **¿Dónde se verificó?** Ficha del juego en RetroGames.cz (`play_055-NES.php`).
+* **Créditos:** Desarrollado y publicado por **Nintendo** (1984). Diseño: **Shigeru Miyamoto**. Música: **Akito Nakatsuka**.
+* **Notas:** Juego comercial clásico de NES (tamaño: 24 KB; emulador recomendado: FCEUX). A diferencia de los juegos *homebrew* anteriores, cuenta con **Copyright propietario de Nintendo**; la página web solo permite jugarlo en línea (*stream only*, sin descarga) y aclara que la licencia *Creative Commons 3.0* del sitio aplica únicamente a los textos descriptivos, no a la propiedad intelectual del juego (por lo que no debe incluirse la ROM en un repositorio público de GitHub).
