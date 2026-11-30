@@ -4,7 +4,7 @@ Proyecto final de Fundamentos de Sistemas Embebidos (Facultad de Ingeniería, UN
 Consola retro sobre una Raspberry Pi 3B con Raspberry Pi OS Lite. Emula NES, SNES y GBA
 con Mednafen, tiene un menú propio y se opera solo con un gamepad.
 
-**Video demostrativo:** [ENLACE DE YOUTUBE]
+**Video demostrativo:** [https://youtu.be/Z3YAnkHUAS4]
 
 ## Características
 - Arranque directo, sin escritorio
