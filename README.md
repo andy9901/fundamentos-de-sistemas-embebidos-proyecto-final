@@ -23,13 +23,17 @@ con Mednafen, tiene un menú propio y se opera solo con un gamepad.
 ### Navegar el menú
 | Botón | Acción |
 |---|---|
-| Cruceta | Elegir un juego de la lista |
-| A | Jugar el juego seleccionado |
-| LB / RB | Cambiar de consola (NES, SNES, GBA) |
-| Menu | Apagar el sistema (pide confirmación) |
+| Cruceta | Elegir un juego |
+| A | Jugar |
+| LB / RB | Cambiar de consola |
+| Select | Modo kiosko (carrusel de fotos y videos) |
+| Menu | Abrir el apagado (A confirma, B cancela) |
 
 ### Salir de un juego
-Con el gamepad, presionando [Menu + View]. El sistema regresa al menú.
+Pulsación corta del botón Xbox.
+
+### Apagar
+Mantener el botón Xbox 3 segundos, o Menu y luego A.
 
 ### Importar ROMs desde una memoria USB
 1. Inserta una memoria USB con los ROMs dentro de sus carpetas.
