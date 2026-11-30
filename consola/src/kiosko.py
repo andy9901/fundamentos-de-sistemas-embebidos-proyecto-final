@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # kiosko.py — Carrusel de fotos y videos en modo kiosko para la consola retro
+# Autor: Luis Zuñiga Salgado · Licencia: MIT
 import os
 import queue
 import subprocess as sp
