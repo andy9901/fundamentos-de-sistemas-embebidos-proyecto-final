@@ -91,8 +91,8 @@ vid/      enlace del video
 El detalle de cada juego (créditos de arte y música, evidencias) está en [assets/ROMS.md](assets/ROMS.md).
 
 Otros componentes:
-- Mednafen: GPL [versión: confirma en `COPYING`]
-- Pygame: [licencia: confirma en su sitio]
+- Mednafen: GNU Versión GPL-2.0 o posterior
+- Pygame: GNU Versión 2.1 Copyright (C) 1991, 1999
 
 ## Licencia
 El código de este proyecto se distribuye bajo licencia MIT. Ver [LICENSE](LICENSE).
